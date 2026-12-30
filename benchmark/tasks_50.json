@@ -1,0 +1,184 @@
+{
+  "version": "synthetic-demo-1.0",
+  "count": 2,
+  "delivery": {
+    "scope": "模拟演示",
+    "inputs": "仅授权列",
+    "files": {
+      "answer.json": "结构化答案",
+      "solution.py": "可复算程序",
+      "checks.md": "核验说明"
+    },
+    "rows": "每表数组",
+    "precision": "按照任务单位",
+    "score": "演示不计分",
+    "evaluation": "离线核验"
+  },
+  "rules": [
+    "仅使用模拟输入"
+  ],
+  "numeric_policy": {
+    "continuous": "绝对误差不超过 0.000001"
+  },
+  "tasks": [
+    {
+      "id": "Q901",
+      "module": "模拟金融核验",
+      "title": "模拟公司期末资产收益率",
+      "task": "计算 DEMO_A 2024 年 ROA，以百分数输出。",
+      "inputs": [
+        {
+          "path": "data/stimulated/demo_assets.csv",
+          "columns": [
+            "company",
+            "year",
+            "net_profit",
+            "total_assets"
+          ]
+        }
+      ],
+      "scope": "仅使用本题人工合成数据。",
+      "method_requirements": [
+        "净利润除以期末总资产乘100。"
+      ],
+      "verification": [
+        "独立复算结果",
+        "核对单位与样本"
+      ],
+      "outputs": [
+        {
+          "id": "summary",
+          "path": "tables.summary"
+        }
+      ],
+      "answer_schema": {
+        "type": "object",
+        "properties": {
+          "question_id": {
+            "const": "Q901"
+          },
+          "tables": {
+            "type": "object",
+            "properties": {
+              "summary": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "roa_percent": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "roa_percent"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1,
+                "maxItems": 1,
+                "x-layout": "single",
+                "x-key": []
+              }
+            },
+            "required": [
+              "summary"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "question_id",
+          "tables"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "id": "Q902",
+      "module": "模拟金融核验",
+      "title": "模拟组合收益差",
+      "task": "计算 2025-01 的 LOW 和 HIGH 等权收益率及 LOW-HIGH，均用小数。",
+      "inputs": [
+        {
+          "path": "data/stimulated/demo_membership.csv",
+          "columns": [
+            "formation_month",
+            "group",
+            "code"
+          ]
+        },
+        {
+          "path": "data/stimulated/demo_returns.csv",
+          "columns": [
+            "holding_month",
+            "code",
+            "return"
+          ]
+        }
+      ],
+      "scope": "仅使用本题人工合成数据。",
+      "method_requirements": [
+        "根据 2024-12 形成名单关联持有月收益，纳入零收益。"
+      ],
+      "verification": [
+        "独立复算结果",
+        "核对单位与样本"
+      ],
+      "outputs": [
+        {
+          "id": "summary",
+          "path": "tables.summary"
+        }
+      ],
+      "answer_schema": {
+        "type": "object",
+        "properties": {
+          "question_id": {
+            "const": "Q902"
+          },
+          "tables": {
+            "type": "object",
+            "properties": {
+              "summary": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "low_return": {
+                      "type": "number"
+                    },
+                    "high_return": {
+                      "type": "number"
+                    },
+                    "spread": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "low_return",
+                    "high_return",
+                    "spread"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1,
+                "maxItems": 1,
+                "x-layout": "single",
+                "x-key": []
+              }
+            },
+            "required": [
+              "summary"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "question_id",
+          "tables"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

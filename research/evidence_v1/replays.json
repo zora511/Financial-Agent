@@ -1,0 +1,499 @@
+{
+  "backend_fatal": {
+    "rounds": [
+      {
+        "index": 1,
+        "action": "execute",
+        "status": "BACKEND_ERROR",
+        "ok": false
+      }
+    ],
+    "validation_history": [],
+    "latest_valid_attempt_id": null,
+    "status": "EXECUTION_FATAL",
+    "model_calls": 1,
+    "execution_count": 1,
+    "repair_count": 0,
+    "validation_count": 0,
+    "validation_failure_count": 0,
+    "final_validation_status": "NOT_RUN",
+    "model_calls_remaining": 3,
+    "repair_attempts_remaining": 2
+  },
+  "finish": {
+    "rounds": [
+      {
+        "index": 1,
+        "action": "execute",
+        "status": "SUCCESS",
+        "ok": true
+      },
+      {
+        "index": 2,
+        "action": "validation",
+        "status": "VALIDATION_PASSED",
+        "validation_index": 1,
+        "error_count": 0,
+        "error_codes": []
+      },
+      {
+        "index": 3,
+        "action": "finish",
+        "status": "ACCEPTED",
+        "validation_status": "VALIDATION_PASSED"
+      }
+    ],
+    "validation_history": [
+      {
+        "validation_index": 1,
+        "attempt_id": "VER_1",
+        "model_call": 2,
+        "status": "VALIDATION_PASSED",
+        "error_count": 0,
+        "warning_count": 3,
+        "errors_truncated": false,
+        "warnings_truncated": false,
+        "error_enumeration_complete": true,
+        "error_codes": [],
+        "locations": [],
+        "repair_triggered": false
+      }
+    ],
+    "latest_valid_attempt_id": "VER_1",
+    "status": "STRUCTURE_VALIDATED",
+    "model_calls": 2,
+    "execution_count": 1,
+    "repair_count": 0,
+    "validation_count": 1,
+    "validation_failure_count": 0,
+    "final_validation_status": "VALIDATION_PASSED",
+    "model_calls_remaining": 0,
+    "repair_attempts_remaining": 0
+  },
+  "finish_spare": {
+    "rounds": [
+      {
+        "index": 1,
+        "action": "execute",
+        "status": "SUCCESS",
+        "ok": true
+      },
+      {
+        "index": 2,
+        "action": "validation",
+        "status": "VALIDATION_PASSED",
+        "validation_index": 1,
+        "error_count": 0,
+        "error_codes": []
+      },
+      {
+        "index": 3,
+        "action": "finish",
+        "status": "ACCEPTED",
+        "validation_status": "VALIDATION_PASSED"
+      }
+    ],
+    "validation_history": [
+      {
+        "validation_index": 1,
+        "attempt_id": "VER_1",
+        "model_call": 2,
+        "status": "VALIDATION_PASSED",
+        "error_count": 0,
+        "warning_count": 3,
+        "errors_truncated": false,
+        "warnings_truncated": false,
+        "error_enumeration_complete": true,
+        "error_codes": [],
+        "locations": [],
+        "repair_triggered": false
+      }
+    ],
+    "latest_valid_attempt_id": "VER_1",
+    "status": "STRUCTURE_VALIDATED",
+    "model_calls": 2,
+    "execution_count": 1,
+    "repair_count": 0,
+    "validation_count": 1,
+    "validation_failure_count": 0,
+    "final_validation_status": "VALIDATION_PASSED",
+    "model_calls_remaining": 3,
+    "repair_attempts_remaining": 2
+  },
+  "new_success": {
+    "rounds": [
+      {
+        "index": 1,
+        "action": "execute",
+        "status": "SUCCESS",
+        "ok": true
+      },
+      {
+        "index": 2,
+        "action": "execute",
+        "status": "SUCCESS",
+        "ok": true
+      },
+      {
+        "index": 3,
+        "action": "validation",
+        "status": "VALIDATION_PASSED",
+        "validation_index": 1,
+        "error_count": 0,
+        "error_codes": []
+      },
+      {
+        "index": 4,
+        "action": "finish",
+        "status": "ACCEPTED",
+        "validation_status": "VALIDATION_PASSED"
+      }
+    ],
+    "validation_history": [
+      {
+        "validation_index": 1,
+        "attempt_id": "VER_1",
+        "model_call": 3,
+        "status": "VALIDATION_PASSED",
+        "error_count": 0,
+        "warning_count": 3,
+        "errors_truncated": false,
+        "warnings_truncated": false,
+        "error_enumeration_complete": true,
+        "error_codes": [],
+        "locations": [],
+        "repair_triggered": false
+      }
+    ],
+    "latest_valid_attempt_id": "VER_1",
+    "status": "STRUCTURE_VALIDATED",
+    "model_calls": 3,
+    "execution_count": 2,
+    "repair_count": 1,
+    "validation_count": 1,
+    "validation_failure_count": 0,
+    "final_validation_status": "VALIDATION_PASSED",
+    "model_calls_remaining": 0,
+    "repair_attempts_remaining": 0
+  },
+  "revoked": {
+    "rounds": [
+      {
+        "index": 1,
+        "action": "execute",
+        "status": "SUCCESS",
+        "ok": true
+      },
+      {
+        "index": 2,
+        "action": "execute",
+        "status": "RUNTIME_ERROR",
+        "ok": false
+      },
+      {
+        "index": 3,
+        "action": "finish",
+        "status": "REJECTED_NO_VALID_ARTIFACT"
+      }
+    ],
+    "validation_history": [],
+    "latest_valid_attempt_id": "VER_1",
+    "status": "MODEL_BUDGET_EXHAUSTED",
+    "model_calls": 3,
+    "execution_count": 2,
+    "repair_count": 1,
+    "validation_count": 0,
+    "validation_failure_count": 0,
+    "final_validation_status": "NOT_RUN",
+    "model_calls_remaining": 0,
+    "repair_attempts_remaining": 0
+  },
+  "budget_skip": {
+    "rounds": [
+      {
+        "index": 1,
+        "action": "execute",
+        "status": "SUCCESS",
+        "ok": true
+      },
+      {
+        "index": 2,
+        "action": "execute",
+        "status": "SKIPPED_REPAIR_BUDGET_EXHAUSTED",
+        "ok": false
+      },
+      {
+        "index": 3,
+        "action": "validation",
+        "status": "VALIDATION_PASSED",
+        "validation_index": 1,
+        "error_count": 0,
+        "error_codes": []
+      },
+      {
+        "index": 4,
+        "action": "finish",
+        "status": "ACCEPTED",
+        "validation_status": "VALIDATION_PASSED"
+      }
+    ],
+    "validation_history": [
+      {
+        "validation_index": 1,
+        "attempt_id": "VER_1",
+        "model_call": 3,
+        "status": "VALIDATION_PASSED",
+        "error_count": 0,
+        "warning_count": 3,
+        "errors_truncated": false,
+        "warnings_truncated": false,
+        "error_enumeration_complete": true,
+        "error_codes": [],
+        "locations": [],
+        "repair_triggered": false
+      }
+    ],
+    "latest_valid_attempt_id": "VER_1",
+    "status": "STRUCTURE_VALIDATED",
+    "model_calls": 3,
+    "execution_count": 1,
+    "repair_count": 0,
+    "validation_count": 1,
+    "validation_failure_count": 0,
+    "final_validation_status": "VALIDATION_PASSED",
+    "model_calls_remaining": 0,
+    "repair_attempts_remaining": 0
+  },
+  "runtime_repair": {
+    "rounds": [
+      {
+        "index": 1,
+        "action": "execute",
+        "status": "RUNTIME_ERROR",
+        "ok": false
+      },
+      {
+        "index": 2,
+        "action": "execute",
+        "status": "SUCCESS",
+        "ok": true
+      },
+      {
+        "index": 3,
+        "action": "validation",
+        "status": "VALIDATION_PASSED",
+        "validation_index": 1,
+        "error_count": 0,
+        "error_codes": []
+      },
+      {
+        "index": 4,
+        "action": "finish",
+        "status": "ACCEPTED",
+        "validation_status": "VALIDATION_PASSED"
+      }
+    ],
+    "validation_history": [
+      {
+        "validation_index": 1,
+        "attempt_id": "VER_1",
+        "model_call": 3,
+        "status": "VALIDATION_PASSED",
+        "error_count": 0,
+        "warning_count": 3,
+        "errors_truncated": false,
+        "warnings_truncated": false,
+        "error_enumeration_complete": true,
+        "error_codes": [],
+        "locations": [],
+        "repair_triggered": false
+      }
+    ],
+    "latest_valid_attempt_id": "VER_1",
+    "status": "STRUCTURE_VALIDATED",
+    "model_calls": 3,
+    "execution_count": 2,
+    "repair_count": 1,
+    "validation_count": 1,
+    "validation_failure_count": 0,
+    "final_validation_status": "VALIDATION_PASSED",
+    "model_calls_remaining": 0,
+    "repair_attempts_remaining": 0
+  },
+  "structure_repair": {
+    "rounds": [
+      {
+        "index": 1,
+        "action": "execute",
+        "status": "SUCCESS",
+        "ok": true
+      },
+      {
+        "index": 2,
+        "action": "validation",
+        "status": "VALIDATION_FAILED",
+        "validation_index": 1,
+        "error_count": 1,
+        "error_codes": [
+          "SCHEMA_REQUIRED"
+        ]
+      },
+      {
+        "index": 3,
+        "action": "execute",
+        "status": "SUCCESS",
+        "ok": true
+      },
+      {
+        "index": 4,
+        "action": "validation",
+        "status": "VALIDATION_PASSED",
+        "validation_index": 2,
+        "error_count": 0,
+        "error_codes": []
+      },
+      {
+        "index": 5,
+        "action": "finish",
+        "status": "ACCEPTED",
+        "validation_status": "VALIDATION_PASSED"
+      }
+    ],
+    "validation_history": [
+      {
+        "validation_index": 1,
+        "attempt_id": "VER_1",
+        "model_call": 2,
+        "status": "VALIDATION_FAILED",
+        "error_count": 1,
+        "warning_count": 3,
+        "errors_truncated": false,
+        "warnings_truncated": false,
+        "error_enumeration_complete": true,
+        "error_codes": [
+          "SCHEMA_REQUIRED"
+        ],
+        "locations": [
+          "tables.结果[]"
+        ],
+        "repair_triggered": true
+      },
+      {
+        "validation_index": 2,
+        "attempt_id": "VER_2",
+        "model_call": 4,
+        "status": "VALIDATION_PASSED",
+        "error_count": 0,
+        "warning_count": 3,
+        "errors_truncated": false,
+        "warnings_truncated": false,
+        "error_enumeration_complete": true,
+        "error_codes": [],
+        "locations": [],
+        "repair_triggered": false
+      }
+    ],
+    "latest_valid_attempt_id": "VER_2",
+    "status": "STRUCTURE_VALIDATED",
+    "model_calls": 4,
+    "execution_count": 2,
+    "repair_count": 1,
+    "validation_count": 2,
+    "validation_failure_count": 1,
+    "final_validation_status": "VALIDATION_PASSED",
+    "model_calls_remaining": 0,
+    "repair_attempts_remaining": 0
+  },
+  "readback_failure": {
+    "rounds": [],
+    "validation_history": [],
+    "latest_valid_attempt_id": null,
+    "status": "ARTIFACT_VERIFICATION_FAILED",
+    "model_calls": 1,
+    "execution_count": 1,
+    "repair_count": 0,
+    "validation_count": 0,
+    "validation_failure_count": 0,
+    "final_validation_status": "NOT_RUN",
+    "model_calls_remaining": 0,
+    "repair_attempts_remaining": 0
+  },
+  "checks_only": {
+    "rounds": [
+      {
+        "index": 1,
+        "action": "execute",
+        "status": "SUCCESS",
+        "ok": true
+      },
+      {
+        "index": 2,
+        "action": "validation",
+        "status": "VALIDATION_FAILED",
+        "validation_index": 1,
+        "error_count": 1,
+        "error_codes": [
+          "EMPTY_ARTIFACT"
+        ]
+      },
+      {
+        "index": 3,
+        "action": "validation",
+        "status": "VALIDATION_PASSED",
+        "validation_index": 2,
+        "error_count": 0,
+        "error_codes": []
+      },
+      {
+        "index": 4,
+        "action": "finish",
+        "status": "ACCEPTED",
+        "validation_status": "VALIDATION_PASSED"
+      }
+    ],
+    "validation_history": [
+      {
+        "validation_index": 1,
+        "attempt_id": "VER_1",
+        "model_call": 2,
+        "status": "VALIDATION_FAILED",
+        "error_count": 1,
+        "warning_count": 2,
+        "errors_truncated": false,
+        "warnings_truncated": false,
+        "error_enumeration_complete": true,
+        "error_codes": [
+          "EMPTY_ARTIFACT"
+        ],
+        "locations": [
+          "checks.md 顶层"
+        ],
+        "repair_triggered": false
+      },
+      {
+        "validation_index": 2,
+        "attempt_id": "VER_1",
+        "model_call": 3,
+        "status": "VALIDATION_PASSED",
+        "error_count": 0,
+        "warning_count": 3,
+        "errors_truncated": false,
+        "warnings_truncated": false,
+        "error_enumeration_complete": true,
+        "error_codes": [],
+        "locations": [],
+        "repair_triggered": false
+      }
+    ],
+    "latest_valid_attempt_id": "VER_1",
+    "status": "STRUCTURE_VALIDATED",
+    "model_calls": 3,
+    "execution_count": 1,
+    "repair_count": 0,
+    "validation_count": 2,
+    "validation_failure_count": 1,
+    "final_validation_status": "VALIDATION_PASSED",
+    "model_calls_remaining": 0,
+    "repair_attempts_remaining": 0
+  }
+}
